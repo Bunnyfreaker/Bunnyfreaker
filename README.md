@@ -1,6 +1,6 @@
 Elijah / Elias
 
-Walltercest truther
+Wallter selfcest truther
 
 Spam follow account / Follow back account— block if unwanted/uncomf
 
